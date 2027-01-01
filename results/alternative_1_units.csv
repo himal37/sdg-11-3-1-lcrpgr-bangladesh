@@ -1,0 +1,338 @@
+id,type,name,district,division,group,pop2011,pop2022,built_2011_km2,built_2022_km2,lcr,pgr,lcrpgr,note
+C01,city_corporation,Dhaka,Dhaka,Dhaka,core,8906039.0,10295786,68.436222,71.650657,0.00427,0.013182,0.323918,
+C02,city_corporation,Chattogram,Chittagong,Chittagong,core,2581643.0,3230507,35.23846,36.526531,0.003323,0.020383,0.163028,
+C03,city_corporation,Gazipur,Gazipur,Dhaka,core,1626077.0,2677715,33.835124,37.757061,0.010538,0.045345,0.232387,
+C04,city_corporation,Rangpur,Rangpur,Rangpur,core,568185.0,708570,10.549503,12.108971,0.013439,0.020073,0.669486,
+C05,city_corporation,Narayanganj,Narayanganj,Dhaka,core,709381.0,967951,11.956041,12.402,0.003391,0.028254,0.120017,
+C06,city_corporation,Cumilla,Comilla,Chittagong,core,326386.0,440233,6.435103,6.971961,0.007584,0.027202,0.27881,
+C07,city_corporation,Mymensingh,Mymensingh,Mymensingh,core,423103.0,577000,8.42734,8.792916,0.003944,0.028202,0.139833,
+C08,city_corporation,Rajshahi,Rajshahi,Rajshahi,core,448087.0,553288,9.777794,10.240622,0.004303,0.019172,0.22445,
+C09,city_corporation,Sylhet,Sylhet,Sylhet,core,479837.0,532839,8.380552,8.522978,0.001545,0.009525,0.162206,
+C10,city_corporation,Khulna,Khulna,Khulna,core,663342.0,719557,12.13153,12.917979,0.005893,0.007395,0.796937,
+C11,city_corporation,Barishal,Barisal,Barisal,core,328278.0,419484,5.664843,7.444961,0.028567,0.022288,1.28175,
+P001,paurashava,Amtali,Barguna,Barisal,core,17311.0,25213,0.377242,0.432138,0.013229,0.034183,0.387001,
+P002,paurashava,Barguna Sadar,Barguna,Barisal,core,32235.0,40019,0.734687,0.801924,0.00832,0.019664,0.423104,
+P003,paurashava,Betagi,Barguna,Barisal,core,10204.0,12924,0.11461,0.162417,0.03792,0.021482,1.76518,
+P004,paurashava,Patharghata,Barguna,Barisal,core,17177.0,21159,0.322457,0.439505,0.032999,0.018954,1.741002,
+P005,paurashava,Bakerganj,Barisal,Barisal,core,15418.0,21425,0.187329,0.406319,0.106273,0.029911,3.552967,
+P006,paurashava,Banari Para,Barisal,Barisal,core,10366.0,12662,0.155108,0.18684,0.018598,0.018189,1.022538,
+P007,paurashava,Gaurnadi,Barisal,Barisal,core,42438.0,48335,0.501449,0.772434,0.049128,0.011828,4.153391,
+P008,paurashava,Mehendiganj,Barisal,Barisal,core,30067.0,34952,0.178364,0.289596,0.056693,0.013686,4.142384,
+P009,paurashava,Muladi,Barisal,Barisal,core,20490.0,25872,0.229447,0.292208,0.024867,0.021202,1.172829,
+P010,paurashava,Ujirpur,Barisal,Barisal,no_2011_population,,17444,0.111887,0.212143,0.081458,,,no separate 2011 population published
+P011,paurashava,Bhola Sadar,Bhola,Barisal,core,47477.0,57154,0.71453,0.934224,0.027952,0.016864,1.657468,
+P012,paurashava,Burhanuddin,Bhola,Barisal,core,13110.0,17945,0.160014,0.238671,0.044687,0.02854,1.565799,
+P013,paurashava,Char Fasson,Bhola,Barisal,supplementary,19595.0,41542,0.295065,0.424452,0.039864,0.068312,0.583557,signs that the boundary was enlarged after 2011
+P014,paurashava,Daulatkhan,Bhola,Barisal,core,16728.0,17319,0.096537,0.119476,0.021601,0.003156,6.843725,
+P015,paurashava,Lalmohan,Bhola,Barisal,supplementary,20522.0,32451,0.233679,0.340052,0.041383,0.041658,0.993408,population growth above 4% a year
+P016,paurashava,Jhalokati Sadar,Jhalokati,Barisal,core,54029.0,68188,0.751585,0.886776,0.016352,0.021159,0.772827,
+P017,paurashava,Nalchity,Jhalokati,Barisal,core,30805.0,31651,0.182512,0.611047,0.213453,0.002463,86.664566,
+P018,paurashava,Bauphal,Patuakhali,Barisal,core,11435.0,14307,0.09579,0.144879,0.046588,0.02037,2.287082,mapped area differs by more than 25% from the area printed by BBS
+P019,paurashava,Galachipa,Patuakhali,Barisal,core,21200.0,25720,0.285737,0.331638,0.014603,0.01757,0.83117,
+P020,paurashava,Kala Para,Patuakhali,Barisal,core,17332.0,22338,0.419252,0.466576,0.010262,0.023067,0.44487,
+P021,paurashava,Kuakata,Patuakhali,Barisal,core,9177.0,13657,0.234609,0.342527,0.041818,0.036141,1.157064,mapped area differs by more than 25% from the area printed by BBS
+P022,paurashava,Patuakhali Sadar,Patuakhali,Barisal,core,65000.0,82505,1.387773,1.620938,0.015274,0.021679,0.704542,
+P023,paurashava,Bhandaria,Pirojpur,Barisal,supplementary,26757.0,30465,0.300733,0.435114,0.040622,0.011798,3.443043,boundary built from the mauza list; 2011 population estimated
+P024,paurashava,Mathbaria,Pirojpur,Barisal,core,18375.0,24959,0.344853,0.454392,0.028876,0.02784,1.037216,
+P025,paurashava,Nesarabad (Swarupkati),Pirojpur,Barisal,core,20019.0,23366,0.136458,0.194832,0.038889,0.014055,2.766982,
+P026,paurashava,Pirojpur Sadar,Pirojpur,Barisal,core,60056.0,72678,0.662359,1.016761,0.048642,0.017342,2.804875,
+P027,paurashava,Bandarban,Bandarban,Chittagong,core,41434.0,52933,0.734502,0.88865,0.019079,0.022266,0.856868,
+P028,paurashava,Lama,Bandarban,Chittagong,core,19014.0,22653,0.29053,0.365769,0.023543,0.01592,1.478848,
+P029,paurashava,Akhaura,Brahamanbaria,Chittagong,core,36262.0,46524,0.688317,0.747695,0.007842,0.022654,0.346172,
+P030,paurashava,Banchharampur,Brahamanbaria,Chittagong,supplementary,27090.0,33067,0.414872,0.439646,0.005429,0.018125,0.299511,boundary built from the mauza list; 2011 population estimated
+P031,paurashava,Brahmanbaria,Brahamanbaria,Chittagong,core,172017.0,264326,2.97527,3.098198,0.003756,0.039054,0.096177,
+P032,paurashava,Kasba,Brahamanbaria,Chittagong,core,40416.0,52016,0.711857,0.85857,0.018736,0.022939,0.816801,mapped area differs by more than 25% from the area printed by BBS
+P033,paurashava,Nabinagar,Brahamanbaria,Chittagong,core,53157.0,68204,0.780595,0.948836,0.019594,0.022659,0.864703,
+P034,paurashava,Chandpur,Chandpur,Chittagong,core,159021.0,203436,2.135105,2.397671,0.01118,0.022392,0.49926,
+P035,paurashava,Faridganj,Chandpur,Chittagong,core,35090.0,40788,0.248238,0.366413,0.043278,0.013679,3.163754,
+P036,paurashava,Hajiganj,Chandpur,Chittagong,core,63892.0,79482,0.831333,1.003528,0.01883,0.019849,0.948674,
+P037,paurashava,Kachua,Chandpur,Chittagong,core,27024.0,30837,0.338872,0.442432,0.027782,0.011999,2.31533,mapped area differs by more than 25% from the area printed by BBS
+P038,paurashava,Matlab,Chandpur,Chittagong,core,59286.0,65768,0.509176,0.698055,0.033723,0.009433,3.575059,
+P039,paurashava,Sengarchar,Chandpur,Chittagong,core,36691.0,39762,0.534348,0.690362,0.026543,0.007307,3.632374,
+P040,paurashava,Shahrasti,Chandpur,Chittagong,supplementary,28287.0,45975,0.389124,0.603126,0.049996,0.044154,1.132311,population growth above 4% a year
+P041,paurashava,Banshkhali,Chittagong,Chittagong,core,36910.0,46784,0.417702,0.502983,0.018561,0.021551,0.861254,
+P042,paurashava,Baroiar Hat,Chittagong,Chittagong,core,11602.0,15728,0.372504,0.398649,0.006381,0.02766,0.230679,
+P043,paurashava,Boalkhali,Chittagong,Chittagong,supplementary,68190.0,79356,0.970381,1.159251,0.017694,0.013786,1.283487,boundary built from the mauza list; 2011 population estimated
+P044,paurashava,Chandanaish,Chittagong,Chittagong,core,35248.0,40604,0.555788,0.647066,0.01493,0.01286,1.160985,
+P045,paurashava,Fatikchhari,Chittagong,Chittagong,no_2011_population,,53631,0.864979,0.988651,0.012998,,,no separate 2011 population published
+P046,paurashava,Hathazari,Chittagong,Chittagong,no_2011_population,,94224,1.317137,1.427993,0.007651,,,no separate 2011 population published
+P047,paurashava,Mirsharai,Chittagong,Chittagong,core,16218.0,21611,0.341094,0.390068,0.013053,0.026098,0.500135,
+P048,paurashava,Najirhat,Chittagong,Chittagong,no_2011_population,,68320,1.082491,1.295615,0.017898,,,no separate 2011 population published
+P049,paurashava,Patiya,Chittagong,Chittagong,core,55323.0,66808,1.066977,1.173056,0.009038,0.017149,0.527054,
+P050,paurashava,Rangunia,Chittagong,Chittagong,core,32641.0,39141,0.553527,0.635237,0.01342,0.016509,0.812864,mapped area differs by more than 25% from the area printed by BBS
+P051,paurashava,Raozan,Chittagong,Chittagong,core,59148.0,70101,0.935807,1.127544,0.018626,0.015445,1.205987,mapped area differs by more than 25% from the area printed by BBS
+P052,paurashava,Sandwip,Chittagong,Chittagong,core,41365.0,52719,0.584232,0.716005,0.020504,0.022049,0.929941,
+P053,paurashava,Satkania,Chittagong,Chittagong,core,45001.0,53689,0.603183,0.7016,0.014833,0.016048,0.92431,mapped area differs by more than 25% from the area printed by BBS
+P054,paurashava,Sitakunda,Chittagong,Chittagong,core,43555.0,50131,0.589301,0.685817,0.014889,0.012783,1.164752,mapped area differs by more than 25% from the area printed by BBS
+P055,paurashava,Barura,Comilla,Chittagong,core,49126.0,57935,0.82137,0.975181,0.017024,0.014994,1.135374,
+P056,paurashava,Chandina,Comilla,Chittagong,core,46823.0,58655,1.127866,1.232187,0.008409,0.020482,0.41054,mapped area differs by more than 25% from the area printed by BBS
+P057,paurashava,Chauddagram,Comilla,Chittagong,core,38317.0,46330,0.999529,1.134113,0.012241,0.017263,0.709058,mapped area differs by more than 25% from the area printed by BBS
+P058,paurashava,Daudkandi,Comilla,Chittagong,core,46256.0,55024,0.823736,0.940518,0.012888,0.01578,0.816755,
+P059,paurashava,Debidwar,Comilla,Chittagong,core,61418.0,71882,1.074482,1.241612,0.01414,0.014302,0.988699,
+P060,paurashava,Homna,Comilla,Chittagong,core,29173.0,42204,0.54392,0.575724,0.005316,0.03357,0.158347,
+P061,paurashava,Laksam,Comilla,Chittagong,core,70632.0,95087,1.141905,1.311575,0.013508,0.027028,0.499767,
+P062,paurashava,Nangalkot,Comilla,Chittagong,core,26719.0,33421,0.388979,0.471221,0.019221,0.020346,0.944685,
+P063,paurashava,Chakaria,Cox's Bazar,Chittagong,core,72669.0,94397,1.093376,1.226232,0.011046,0.023781,0.464498,
+P064,paurashava,Cox's Bazar,Cox's Bazar,Chittagong,core,167477.0,196374,2.585054,2.764575,0.006313,0.01447,0.436286,
+P065,paurashava,Maheshkhali,Cox's Bazar,Chittagong,supplementary,27321.0,29372,0.234893,0.252196,0.006696,0.006581,1.017614,approximate map position; mapped area differs by more than 25% from the area printed by BBS
+P066,paurashava,Teknaf,Cox's Bazar,Chittagong,core,25056.0,26228,0.508204,0.559135,0.009111,0.004156,2.192284,
+P067,paurashava,Chhagalnaiya,Feni,Chittagong,core,45177.0,59124,0.899274,0.99402,0.009578,0.024459,0.391594,
+P068,paurashava,Daganbhuiyan,Feni,Chittagong,core,32080.0,38150,0.640562,0.728013,0.012411,0.015754,0.787811,
+P069,paurashava,Feni,Feni,Chittagong,core,156971.0,234350,2.914665,3.084227,0.005289,0.036432,0.145164,
+P070,paurashava,Parshuram,Feni,Chittagong,core,29691.0,36108,0.485042,0.595077,0.020623,0.017788,1.159376,
+P071,paurashava,Sonagazi,Feni,Chittagong,core,19866.0,24808,0.370752,0.433314,0.01534,0.020196,0.759571,
+P072,paurashava,Khagrachhari,Khagrachhari,Chittagong,core,47278.0,57372,1.171435,1.300879,0.010045,0.017592,0.571025,
+P073,paurashava,Matiranga,Khagrachhari,Chittagong,core,23913.0,29322,0.454482,0.920535,0.093224,0.018538,5.028846,
+P074,paurashava,Ramgarh,Khagrachhari,Chittagong,core,24854.0,28205,0.354208,0.464208,0.028232,0.011498,2.455344,
+P075,paurashava,Lakshmipur,Lakshmipur,Chittagong,supplementary,83112.0,132220,0.972904,1.218753,0.022972,0.042207,0.544276,population growth above 4% a year
+P076,paurashava,Ramganj,Lakshmipur,Chittagong,core,44775.0,53531,0.376756,0.60219,0.054396,0.016237,3.350053,
+P077,paurashava,Ramgati,Lakshmipur,Chittagong,core,24016.0,30838,0.088367,0.165917,0.079781,0.02273,3.509985,
+P078,paurashava,Roypur,Lakshmipur,Chittagong,core,30756.0,39802,0.29158,0.480276,0.058831,0.023439,2.509953,
+P079,paurashava,Basurhat,Noakhali,Chittagong,core,29877.0,38479,0.581984,0.66519,0.012997,0.023002,0.56504,
+P080,paurashava,Chatkhil,Noakhali,Chittagong,core,31395.0,39755,0.321157,0.619018,0.084315,0.021462,3.928486,
+P081,paurashava,Chaumohani,Noakhali,Chittagong,core,80001.0,100048,1.004892,1.264688,0.023503,0.020328,1.156164,
+P082,paurashava,Hatiya,Noakhali,Chittagong,core,44802.0,57449,0.295526,0.415501,0.036907,0.022604,1.632742,mapped area differs by more than 25% from the area printed by BBS
+P083,paurashava,Kabirhat,Noakhali,Chittagong,core,17448.0,21507,0.104089,0.234569,0.11396,0.019014,5.993484,
+P084,paurashava,Noakhali,Noakhali,Chittagong,core,107654.0,132185,1.565867,1.858415,0.016984,0.018662,0.910112,
+P085,paurashava,Senbagh,Noakhali,Chittagong,core,19065.0,22958,0.316525,0.465941,0.042914,0.016892,2.540471,
+P086,paurashava,Sonaimuri,Noakhali,Chittagong,core,34218.0,44737,0.400319,0.578171,0.040389,0.024368,1.657449,
+P087,paurashava,Baghaichhari,Rangamati,Chittagong,core,13807.0,15644,0.238393,0.401569,0.062226,0.011356,5.479719,
+P088,paurashava,Rangamati,Rangamati,Chittagong,core,84000.0,104187,1.402464,1.768919,0.023754,0.019579,1.213227,
+P089,paurashava,Dhamrai,Dhaka,Dhaka,core,56777.0,81252,1.206267,1.286946,0.00608,0.032584,0.186605,
+P090,paurashava,Dohar,Dhaka,Dhaka,core,36434.0,54589,1.42516,1.616365,0.012197,0.036757,0.331818,
+P091,paurashava,Savar,Dhaka,Dhaka,core,286008.0,384093,4.288703,4.500886,0.004498,0.026806,0.167788,
+P092,paurashava,Alfadanga,Faridpur,Dhaka,supplementary,15307.0,17621,0.254803,0.361946,0.038227,0.012798,2.986853,boundary built from the mauza list; 2011 population estimated
+P093,paurashava,Bhanga,Faridpur,Dhaka,core,34148.0,43197,0.391258,0.514084,0.028539,0.02137,1.335477,mapped area differs by more than 25% from the area printed by BBS
+P094,paurashava,Boalmari,Faridpur,Dhaka,core,27595.0,31129,0.483656,0.642225,0.029805,0.010955,2.720668,mapped area differs by more than 25% from the area printed by BBS
+P095,paurashava,Faridpur,Faridpur,Dhaka,supplementary,121632.0,237266,2.648278,3.06319,0.014243,0.060744,0.234475,signs that the boundary was enlarged after 2011
+P096,paurashava,Madhukhali,Faridpur,Dhaka,no_2011_population,,30365,0.282244,0.341337,0.019033,,,no separate 2011 population published; mapped area differs by more than 25% from the area printed by BBS
+P097,paurashava,Nagarkanda,Faridpur,Dhaka,core,11872.0,15399,0.230076,0.270248,0.015873,0.023647,0.67125,
+P098,paurashava,Kaliakair,Gazipur,Dhaka,supplementary,157162.0,249100,3.033236,3.483081,0.013482,0.041871,0.321999,population growth above 4% a year; map scale corrected
+P099,paurashava,Kaliganj,Gazipur,Dhaka,core,45430.0,60572,1.036559,1.162028,0.011004,0.026151,0.420789,
+P100,paurashava,Sreepur,Gazipur,Dhaka,core,126249.0,258946,4.605683,5.311956,0.013941,0.065306,0.213469,
+P101,paurashava,Gopalganj,Gopalganj,Dhaka,supplementary,51346.0,108508,1.257346,1.456645,0.01441,0.068022,0.211842,signs that the boundary was enlarged after 2011; mapped area differs by more than 25% from the area printed by BBS
+P102,paurashava,Kotalipara,Gopalganj,Dhaka,supplementary,5808.0,21428,0.139323,0.195153,0.036429,0.118678,0.306957,signs that the boundary was enlarged after 2011
+P103,paurashava,Muksudpur,Gopalganj,Dhaka,core,19711.0,28762,0.336877,0.461758,0.0337,0.034353,0.981015,
+P104,paurashava,Tungipara,Gopalganj,Dhaka,core,8596.0,9769,0.133584,0.179571,0.031296,0.011629,2.691256,mapped area differs by more than 25% from the area printed by BBS
+P105,paurashava,Bajitpur,Kishoreganj,Dhaka,core,34898.0,41001,0.567975,0.640255,0.011569,0.014652,0.789616,
+P106,paurashava,Bhairab,Kishoreganj,Dhaka,core,118992.0,156293,1.758404,1.875328,0.006045,0.024789,0.243859,
+P107,paurashava,Hossainpur,Kishoreganj,Dhaka,core,23118.0,29099,0.548262,0.598545,0.008338,0.020917,0.398597,
+P108,paurashava,Karimganj,Kishoreganj,Dhaka,core,26844.0,31031,0.364772,0.416025,0.012773,0.013177,0.96939,
+P109,paurashava,Katiadi,Kishoreganj,Dhaka,core,40725.0,47684,0.779762,0.88492,0.01226,0.014341,0.854867,
+P110,paurashava,Kishoreganj,Kishoreganj,Dhaka,core,103798.0,138051,2.349384,2.505699,0.006049,0.025925,0.233311,mapped area differs by more than 25% from the area printed by BBS
+P111,paurashava,Kuliar Char,Kishoreganj,Dhaka,core,31781.0,35908,0.271481,0.309902,0.012866,0.011099,1.159165,
+P112,paurashava,Pakundia,Kishoreganj,Dhaka,core,28606.0,35879,0.563475,0.620615,0.009219,0.020594,0.447646,
+P113,paurashava,Kalkini,Madaripur,Dhaka,core,41608.0,48865,0.496334,0.783185,0.05254,0.014615,3.594841,mapped area differs by more than 25% from the area printed by BBS
+P114,paurashava,Madaripur,Madaripur,Dhaka,core,62690.0,88743,1.293361,1.443788,0.010573,0.031595,0.334655,mapped area differs by more than 25% from the area printed by BBS
+P115,paurashava,Rajoir,Madaripur,Dhaka,no_2011_population,,44509,0.575744,0.681738,0.016736,,,no separate 2011 population published
+P116,paurashava,Shib Char,Madaripur,Dhaka,core,24154.0,32187,0.468269,0.525696,0.011149,0.026101,0.427141,
+P117,paurashava,Manikganj,Manikganj,Dhaka,core,71698.0,97490,1.482286,1.636838,0.009479,0.027935,0.339312,
+P118,paurashava,Singair,Manikganj,Dhaka,core,26885.0,32019,0.574843,0.680188,0.01666,0.015887,1.048626,
+P119,paurashava,Mirkadim,Munshiganj,Dhaka,core,44145.0,49044,0.681939,0.709706,0.003702,0.009567,0.386915,
+P120,paurashava,Munshiganj,Munshiganj,Dhaka,core,70674.0,93118,1.316786,1.407334,0.006251,0.025072,0.249337,
+P121,paurashava,Araihazar,Narayanganj,Dhaka,no_2011_population,,38433,0.45104,0.485957,0.007038,,,no separate 2011 population published
+P122,paurashava,Gopaldi,Narayanganj,Dhaka,no_2011_population,,47720,0.646787,0.691455,0.006278,,,no separate 2011 population published
+P123,paurashava,Kanchan,Narayanganj,Dhaka,core,49468.0,58017,0.710891,0.858015,0.018814,0.014492,1.298268,
+P124,paurashava,Sonargaon,Narayanganj,Dhaka,core,32796.0,48206,0.715498,0.811886,0.012247,0.035016,0.349748,
+P125,paurashava,Tarabo,Narayanganj,Dhaka,core,150709.0,197658,3.771567,4.11537,0.008287,0.024653,0.336139,
+P126,paurashava,Ghorashal,Narsingdi,Dhaka,core,85949.0,101689,1.545215,1.787149,0.014234,0.015288,0.931047,
+P127,paurashava,Madhabdi,Narsingdi,Dhaka,core,49583.0,73910,0.93089,1.021276,0.008827,0.036291,0.243227,mapped area differs by more than 25% from the area printed by BBS
+P128,paurashava,Manohardi,Narsingdi,Dhaka,core,17635.0,22808,0.317503,0.352545,0.010033,0.023384,0.429069,mapped area differs by more than 25% from the area printed by BBS
+P129,paurashava,Narsingdi,Narsingdi,Dhaka,core,146115.0,180699,2.1389,2.296143,0.006683,0.019313,0.346057,
+P130,paurashava,Roypura,Narsingdi,Dhaka,core,34904.0,41375,0.374366,0.425356,0.012382,0.015461,0.800835,
+P131,paurashava,Shibpur,Narsingdi,Dhaka,core,20272.0,25479,0.25223,0.284375,0.011585,0.020783,0.557444,
+P132,paurashava,Goalandaghat,Rajbari,Dhaka,core,18663.0,22369,0.294293,0.341136,0.01447,0.016467,0.878752,
+P133,paurashava,Pangsha,Rajbari,Dhaka,core,29098.0,36440,0.71589,0.840846,0.015868,0.020454,0.775771,
+P134,paurashava,Rajbari,Rajbari,Dhaka,core,56313.0,65410,0.882556,1.032936,0.01549,0.013614,1.137838,
+P135,paurashava,Bhedarganj,Shariatpur,Dhaka,core,8169.0,10301,0.115105,0.150192,0.027712,0.021081,1.314525,
+P136,paurashava,Damudya,Shariatpur,Dhaka,core,14242.0,16264,0.185896,0.26128,0.036865,0.012069,3.054509,
+P137,paurashava,Gosairhat,Shariatpur,Dhaka,supplementary,19643.0,24753,0.182796,0.274361,0.045538,0.021021,2.166353,boundary built from the mauza list; 2011 population estimated
+P138,paurashava,Naria,Shariatpur,Dhaka,core,22773.0,28918,0.239278,0.345263,0.040267,0.021717,1.854172,
+P139,paurashava,Shariatpur,Shariatpur,Dhaka,core,49535.0,70564,0.751704,1.102143,0.042381,0.032167,1.31752,
+P140,paurashava,Zanjira,Shariatpur,Dhaka,core,21251.0,26662,0.32605,0.45119,0.034891,0.020621,1.692002,
+P141,paurashava,Basail,Tangail,Dhaka,no_2011_population,,23794,0.441142,0.546209,0.021652,,,no separate 2011 population published
+P142,paurashava,Bhuapur,Tangail,Dhaka,core,28193.0,36974,0.335982,0.421626,0.023173,0.024649,0.940126,
+P143,paurashava,Dhanbari,Tangail,Dhaka,core,36125.0,42696,0.606697,0.762563,0.023355,0.015193,1.537271,
+P144,paurashava,Elenga,Tangail,Dhaka,no_2011_population,,49781,0.798309,0.940886,0.016236,,,no separate 2011 population published
+P145,paurashava,Ghatail,Tangail,Dhaka,core,28279.0,36833,0.741121,0.841436,0.012305,0.024025,0.51218,
+P146,paurashava,Gopalpur,Tangail,Dhaka,core,50160.0,55233,0.618865,0.748297,0.019013,0.008758,2.17083,
+P147,paurashava,Kalihati,Tangail,Dhaka,core,36604.0,41799,0.781383,0.967673,0.021674,0.012065,1.796409,
+P148,paurashava,Madhupur,Tangail,Dhaka,core,56342.0,63727,1.014377,1.20911,0.017452,0.011197,1.558622,
+P149,paurashava,Mirzapur,Tangail,Dhaka,core,28602.0,33330,0.68006,0.705802,0.003441,0.013907,0.247427,mapped area differs by more than 25% from the area printed by BBS
+P150,paurashava,Sakhipur,Tangail,Dhaka,core,30028.0,43518,1.275363,1.458632,0.013064,0.033731,0.387285,
+P151,paurashava,Tangail,Tangail,Dhaka,core,167412.0,212858,3.26821,3.689707,0.011724,0.021833,0.536995,
+P152,paurashava,Bagerhat,Bagerhat,Khulna,core,49073.0,55086,1.006927,1.213345,0.018636,0.010508,1.773543,
+P153,paurashava,Mongla Port,Bagerhat,Khulna,core,39837.0,42606,1.462397,1.738828,0.017184,0.006109,2.812923,
+P154,paurashava,Morrelganj,Bagerhat,Khulna,core,21741.0,23314,0.260058,0.370034,0.038445,0.00635,6.05393,mapped area differs by more than 25% from the area printed by BBS
+P155,paurashava,Alamdanga,Chuadanga,Khulna,core,32048.0,34811,0.966033,1.02912,0.005937,0.007518,0.789678,
+P156,paurashava,Chuadanga,Chuadanga,Khulna,core,85786.0,97532,2.291801,2.476716,0.007335,0.011666,0.62876,
+P157,paurashava,Darshana,Chuadanga,Khulna,core,33396.0,36902,0.753541,0.794963,0.004997,0.009075,0.55064,mapped area differs by more than 25% from the area printed by BBS
+P158,paurashava,Jiban Nagar,Chuadanga,Khulna,core,25518.0,29170,0.727834,0.781209,0.006667,0.01216,0.548268,
+P159,paurashava,Bagher Para,Jessore,Khulna,supplementary,8290.0,9570,0.147302,0.204641,0.035387,0.013053,2.71105,boundary from a small-scale upazila map
+P160,paurashava,Benapole,Jessore,Khulna,supplementary,36524.0,44352,0.890562,1.184042,0.029959,0.017653,1.697037,boundary from a small-scale upazila map
+P161,paurashava,Chaugachha,Jessore,Khulna,supplementary,21422.0,26069,0.63971,0.75998,0.017091,0.017848,0.957611,boundary from a small-scale upazila map
+P162,paurashava,Jessore,Jessore,Khulna,supplementary,201796.0,209330,3.777585,4.004824,0.005469,0.003332,1.641118,boundary from a small-scale upazila map
+P163,paurashava,Jhikargachha,Jessore,Khulna,supplementary,32774.0,37029,0.602192,0.723675,0.018339,0.011097,1.652665,boundary from a small-scale upazila map
+P164,paurashava,Keshabpur,Jessore,Khulna,supplementary,26229.0,32557,0.417227,0.624982,0.045267,0.019648,2.303936,boundary from a small-scale upazila map
+P165,paurashava,Manirampur,Jessore,Khulna,supplementary,28138.0,30981,0.450897,0.705844,0.051402,0.00875,5.874337,boundary from a small-scale upazila map
+P166,paurashava,Noapara,Jessore,Khulna,supplementary,85856.0,96058,1.355339,2.098029,0.049816,0.010207,4.880394,boundary from a small-scale upazila map
+P167,paurashava,Harinakunda,Jhenaidah,Khulna,core,22011.0,26161,0.514736,0.568508,0.009497,0.015702,0.604805,mapped area differs by more than 25% from the area printed by BBS
+P168,paurashava,Jhenaidah,Jhenaidah,Khulna,core,107834.0,140256,1.724939,1.966248,0.012718,0.023898,0.532167,
+P169,paurashava,Kaliganj,Jhenaidah,Khulna,core,45341.0,58820,0.755471,0.885601,0.015659,0.023661,0.661816,
+P170,paurashava,Kotchandpur,Jhenaidah,Khulna,core,33094.0,38213,0.782289,0.869047,0.010082,0.013075,0.771098,
+P171,paurashava,Maheshpur,Jhenaidah,Khulna,core,27670.0,32778,0.716563,0.820488,0.013185,0.015401,0.856111,
+P172,paurashava,Shailkupa,Jhenaidah,Khulna,core,35271.0,39694,0.529581,0.619271,0.015397,0.01074,1.433581,
+P173,paurashava,Chalna,Khulna,Khulna,core,14188.0,16208,0.290519,0.39575,0.032929,0.012101,2.72121,
+P174,paurashava,Paikgachha,Khulna,Khulna,supplementary,16017.0,19546,0.327784,0.434226,0.029521,0.018102,1.630825,approximate map position; mapped area differs by more than 25% from the area printed by BBS
+P175,paurashava,Bheramara,Kushtia,Khulna,core,22124.0,26403,0.623546,0.649985,0.003855,0.016074,0.239809,
+P176,paurashava,Khoksa,Kushtia,Khulna,core,17607.0,19049,0.433318,0.48368,0.010566,0.007156,1.47647,
+P177,paurashava,Kumarkhali,Kushtia,Khulna,core,21914.0,24466,0.547665,0.613475,0.010924,0.010014,1.090823,mapped area differs by more than 25% from the area printed by BBS
+P178,paurashava,Kushtia,Kushtia,Khulna,supplementary,102988.0,221804,4.632178,4.924305,0.005733,0.069744,0.082203,signs that the boundary was enlarged after 2011
+P179,paurashava,Mirpur,Kushtia,Khulna,core,22417.0,26707,0.473267,0.519541,0.008889,0.015919,0.558377,
+P180,paurashava,Magura,Magura,Khulna,core,98355.0,114240,1.934761,2.240416,0.014362,0.013611,1.05519,
+P181,paurashava,Gangni,Meherpur,Khulna,core,25500.0,30063,0.824703,0.893472,0.007581,0.014965,0.506549,
+P182,paurashava,Meherpur,Meherpur,Khulna,core,43133.0,47133,1.432376,1.526218,0.005956,0.008062,0.738736,
+P183,paurashava,Kalia,Narail,Khulna,core,19678.0,22332,0.399793,0.702713,0.068881,0.011502,5.988731,mapped area differs by more than 25% from the area printed by BBS
+P184,paurashava,Lohagara,Narail,Khulna,core,25290.0,34333,0.469809,0.649541,0.034779,0.027791,1.251446,
+P185,paurashava,Narail,Narail,Khulna,core,42299.0,52974,0.736531,0.930308,0.023918,0.020458,1.169106,
+P186,paurashava,Kalaroa,Satkhira,Khulna,core,27250.0,30768,0.386339,0.489092,0.024179,0.011038,2.190418,
+P187,paurashava,Satkhira,Satkhira,Khulna,core,113322.0,138397,2.24148,2.818406,0.023399,0.018172,1.28762,
+P188,paurashava,Bakshiganj,Jamalpur,Mymensingh,supplementary,43983.0,51189,0.557553,0.700494,0.023306,0.013793,1.689745,boundary built from the mauza list; 2011 population estimated
+P189,paurashava,Dewanganj,Jamalpur,Mymensingh,core,38027.0,41120,0.491619,0.5837,0.017028,0.007109,2.395237,
+P190,paurashava,Hazrabari,Jamalpur,Mymensingh,supplementary,17560.0,19447,0.228488,0.32179,0.037122,0.009279,4.000686,boundary built from the mauza list; 2011 population estimated
+P191,paurashava,Islampur,Jamalpur,Mymensingh,core,38568.0,41140,0.552723,0.664317,0.018354,0.005869,3.127398,
+P192,paurashava,Jamalpur,Jamalpur,Mymensingh,core,142764.0,158873,2.714831,3.05287,0.01132,0.009719,1.164652,
+P193,paurashava,Madarganj,Jamalpur,Mymensingh,core,33169.0,36975,0.732291,0.844632,0.013946,0.009875,1.412278,
+P194,paurashava,Melandaha,Jamalpur,Mymensingh,core,31320.0,38375,0.511646,0.598894,0.015502,0.018468,0.8394,
+P195,paurashava,Sarishabari,Jamalpur,Mymensingh,core,52162.0,55824,0.765272,0.902647,0.016319,0.006168,2.645718,
+P196,paurashava,Bhaluka,Mymensingh,Mymensingh,core,38774.0,50479,1.229169,1.365019,0.010047,0.023982,0.418948,mapped area differs by more than 25% from the area printed by BBS
+P197,paurashava,Fulbaria,Mymensingh,Mymensingh,core,31058.0,40407,0.662974,0.735636,0.009964,0.023922,0.416499,
+P198,paurashava,Gaffargaon,Mymensingh,Mymensingh,core,29325.0,39021,0.695903,0.720631,0.00323,0.025969,0.124391,
+P199,paurashava,Gauripur,Mymensingh,Mymensingh,core,25570.0,31655,0.504071,0.542733,0.006973,0.019407,0.35929,
+P200,paurashava,Haluaghat,Mymensingh,Mymensingh,supplementary,20898.0,24272,0.566991,0.623719,0.009096,0.013606,0.668479,boundary built from the mauza list; 2011 population estimated
+P201,paurashava,Ishwarganj,Mymensingh,Mymensingh,core,28631.0,33632,0.47543,0.531884,0.010795,0.014635,0.737587,
+P202,paurashava,Muktagachha,Mymensingh,Mymensingh,core,49915.0,61420,1.123257,1.171652,0.003917,0.018856,0.207722,mapped area differs by more than 25% from the area printed by BBS
+P203,paurashava,Nandail,Mymensingh,Mymensingh,core,33308.0,36254,0.567653,0.644972,0.012383,0.007705,1.607146,
+P204,paurashava,Phulpur,Mymensingh,Mymensingh,core,25628.0,36088,0.664008,0.688295,0.003325,0.031116,0.106862,
+P205,paurashava,Trishal,Mymensingh,Mymensingh,core,34747.0,43792,0.94642,1.030213,0.008049,0.021033,0.382684,
+P206,paurashava,Durgapur,Netrakona,Mymensingh,core,24306.0,30408,0.549841,0.675713,0.020811,0.020362,1.022065,
+P207,paurashava,Kendua,Netrakona,Mymensingh,core,22363.0,26830,0.5215,0.579118,0.010044,0.016556,0.606682,
+P208,paurashava,Madan,Netrakona,Mymensingh,core,17388.0,18041,0.405081,0.465204,0.013493,0.003352,4.025912,
+P209,paurashava,Mohanganj,Netrakona,Mymensingh,core,27193.0,32384,0.475969,0.523121,0.009006,0.015882,0.567039,
+P210,paurashava,Netrokona,Netrakona,Mymensingh,core,91936.0,122279,2.141105,2.336482,0.008296,0.025928,0.319939,
+P211,paurashava,Nakla,Sherpur,Mymensingh,core,33086.0,38379,0.397366,0.524947,0.029188,0.013491,2.163512,mapped area differs by more than 25% from the area printed by BBS
+P212,paurashava,Nalitabari,Sherpur,Mymensingh,core,27142.0,31036,0.588208,0.636225,0.007421,0.012188,0.608906,
+P213,paurashava,Sherpur,Sherpur,Mymensingh,core,97979.0,123513,2.684651,2.837185,0.005165,0.021054,0.24533,
+P214,paurashava,Sreebardi,Sherpur,Mymensingh,core,24169.0,27826,0.29664,0.364923,0.020926,0.012809,1.633688,mapped area differs by more than 25% from the area printed by BBS
+P215,paurashava,Bogra,Bogra,Rajshahi,core,400983.0,485944,8.956712,9.410776,0.004609,0.01747,0.263799,
+P216,paurashava,Dhunat,Bogra,Rajshahi,core,14206.0,16503,0.306997,0.335727,0.008507,0.013625,0.62439,
+P217,paurashava,Dhupchanchia,Bogra,Rajshahi,core,22406.0,28693,0.844582,0.893225,0.005236,0.022484,0.232864,
+P218,paurashava,Gabtali,Bogra,Rajshahi,core,21455.0,24620,0.5525,0.64801,0.015715,0.012509,1.256295,
+P219,paurashava,Kahaloo,Bogra,Rajshahi,core,13887.0,15958,0.42378,0.454458,0.006581,0.012637,0.520785,mapped area differs by more than 25% from the area printed by BBS
+P220,paurashava,Nandigram,Bogra,Rajshahi,core,18496.0,22275,0.646745,0.705396,0.008244,0.016901,0.487801,
+P221,paurashava,Santahar,Bogra,Rajshahi,core,31037.0,35007,0.881899,0.925772,0.004523,0.010943,0.413305,
+P222,paurashava,Sariakandi,Bogra,Rajshahi,supplementary,18543.0,18818,0.361058,0.378574,0.00441,0.001338,3.295291,population growth below 0.2% a year
+P223,paurashava,Sherpur,Bogra,Rajshahi,core,25152.0,30050,0.619989,0.627242,0.001064,0.016175,0.065754,
+P224,paurashava,Shibganj,Bogra,Rajshahi,core,21643.0,23706,0.538843,0.605923,0.011317,0.008277,1.367326,
+P225,paurashava,Sonatola,Bogra,Rajshahi,core,24720.0,26768,0.44933,0.520719,0.014444,0.007236,1.9961,
+P226,paurashava,Talora,Bogra,Rajshahi,no_2011_population,,20664,0.674921,0.724025,0.006614,,,no separate 2011 population published
+P227,paurashava,Akkelpur,Joypurhat,Rajshahi,core,24227.0,28159,0.680152,0.731257,0.006831,0.013673,0.499584,
+P228,paurashava,Joypurhat,Joypurhat,Rajshahi,core,69033.0,84910,1.640967,1.754015,0.006263,0.018819,0.332795,
+P229,paurashava,Kalai,Joypurhat,Rajshahi,core,16464.0,17936,0.558099,0.621961,0.010402,0.007785,1.336242,
+P230,paurashava,Khetlal,Joypurhat,Rajshahi,core,19343.0,20333,0.644996,0.739101,0.013264,0.004538,2.922977,
+P231,paurashava,Panchbibi,Joypurhat,Rajshahi,core,22475.0,26572,0.573282,0.616202,0.006806,0.015223,0.44709,
+P232,paurashava,Dhamoirhat,Naogaon,Rajshahi,core,15006.0,17456,0.434077,0.462797,0.006015,0.013748,0.437479,
+P233,paurashava,Naogaon,Naogaon,Rajshahi,core,150549.0,178635,3.64684,3.813783,0.004162,0.015551,0.267616,
+P234,paurashava,Nozipur,Naogaon,Rajshahi,core,21670.0,27826,0.626161,0.702909,0.011143,0.022731,0.490189,
+P235,paurashava,Bagatipara,Natore,Rajshahi,core,9975.0,10727,0.353626,0.368641,0.00386,0.006607,0.58418,
+P236,paurashava,Banpara,Natore,Rajshahi,core,22247.0,32374,0.655305,0.720205,0.009003,0.034104,0.263996,
+P237,paurashava,Baraigram,Natore,Rajshahi,core,17276.0,19676,0.561119,0.636593,0.012228,0.011826,1.034024,
+P238,paurashava,Gopalpur (Lalpur),Natore,Rajshahi,core,21042.0,22562,0.458494,0.47214,0.002706,0.006341,0.426697,
+P239,paurashava,Gurudaspur,Natore,Rajshahi,core,32807.0,37880,0.957424,1.00843,0.004843,0.013071,0.370521,
+P240,paurashava,Naldanga,Natore,Rajshahi,core,10266.0,11602,0.29467,0.314766,0.0062,0.011122,0.557453,
+P241,paurashava,Natore,Natore,Rajshahi,core,81203.0,87067,2.21919,2.344916,0.00515,0.006339,0.812524,
+P242,paurashava,Singra,Natore,Rajshahi,core,33192.0,39855,0.826136,0.871213,0.00496,0.016631,0.298264,
+P243,paurashava,Chapai Nababganj,Nawabganj,Rajshahi,core,180731.0,201000,3.991851,4.15866,0.003799,0.009663,0.393124,
+P244,paurashava,Nachole,Nawabganj,Rajshahi,core,17364.0,21928,0.653349,0.755551,0.014221,0.021215,0.670307,
+P245,paurashava,Rahanpur,Nawabganj,Rajshahi,core,34941.0,39168,0.849451,0.907564,0.006219,0.010382,0.599067,
+P246,paurashava,Shibganj,Nawabganj,Rajshahi,core,42693.0,52005,1.048509,1.186211,0.011939,0.017937,0.665626,
+P247,paurashava,Atgharia,Pabna,Rajshahi,core,13686.0,16744,0.197485,0.220646,0.010662,0.018333,0.581558,
+P248,paurashava,Bera,Pabna,Rajshahi,core,50068.0,63336,0.915838,0.991999,0.00756,0.02137,0.353762,
+P249,paurashava,Bhangura,Pabna,Rajshahi,core,20606.0,23715,0.466226,0.515287,0.009566,0.012775,0.748828,
+P250,paurashava,Chatmohar,Pabna,Rajshahi,core,14443.0,19357,0.365545,0.395921,0.007554,0.026622,0.283762,
+P251,paurashava,Faridpur,Pabna,Rajshahi,core,14010.0,15709,0.335082,0.367584,0.008818,0.010406,0.847399,mapped area differs by more than 25% from the area printed by BBS
+P252,paurashava,Ishwardi,Pabna,Rajshahi,core,66255.0,81135,1.619973,1.682387,0.003503,0.018419,0.190165,
+P253,paurashava,Pabna,Pabna,Rajshahi,core,144442.0,175982,3.502861,3.677882,0.004542,0.017955,0.252983,
+P254,paurashava,Santhia,Pabna,Rajshahi,core,38704.0,41249,0.693912,0.7594,0.00858,0.005789,1.481933,
+P255,paurashava,Sujanagar,Pabna,Rajshahi,core,25461.0,29732,0.691675,0.764425,0.009562,0.014098,0.678243,
+P256,paurashava,Arani,Rajshahi,Rajshahi,core,16550.0,17815,0.384457,0.414335,0.007065,0.006696,1.055113,
+P257,paurashava,Bagha,Rajshahi,Rajshahi,core,27623.0,39286,0.827316,0.906823,0.008737,0.03202,0.272847,mapped area differs by more than 25% from the area printed by BBS
+P258,paurashava,Bhabanigonj,Rajshahi,Rajshahi,core,17955.0,20044,0.547196,0.574032,0.004458,0.010006,0.4456,
+P259,paurashava,Charghat,Rajshahi,Rajshahi,core,38409.0,40549,0.8993,0.922472,0.002342,0.004929,0.47522,mapped area differs by more than 25% from the area printed by BBS
+P260,paurashava,Durgapur,Rajshahi,Rajshahi,core,26671.0,29182,0.888514,0.939803,0.005248,0.00818,0.641568,
+P261,paurashava,Godagari,Rajshahi,Rajshahi,core,39766.0,48629,0.968803,1.077798,0.010228,0.018292,0.559147,
+P262,paurashava,Kakanhat,Rajshahi,Rajshahi,core,16569.0,19148,0.615098,0.719072,0.015367,0.013151,1.168474,mapped area differs by more than 25% from the area printed by BBS
+P263,paurashava,Katakhali,Rajshahi,Rajshahi,core,28613.0,35016,0.833784,0.881662,0.00522,0.018359,0.284353,
+P264,paurashava,Kesharhat,Rajshahi,Rajshahi,core,19645.0,22534,0.789326,0.829036,0.004574,0.012473,0.366676,mapped area differs by more than 25% from the area printed by BBS
+P265,paurashava,Mundumala,Rajshahi,Rajshahi,core,21940.0,25863,0.830611,0.94775,0.012821,0.014955,0.857299,
+P266,paurashava,Noahata,Rajshahi,Rajshahi,core,57119.0,66516,1.959436,2.118283,0.00737,0.013846,0.532272,
+P267,paurashava,Puthia,Rajshahi,Rajshahi,core,20610.0,21516,0.631953,0.706607,0.010739,0.003911,2.745956,mapped area differs by more than 25% from the area printed by BBS
+P268,paurashava,Tahirpur,Rajshahi,Rajshahi,supplementary,17944.0,19906,0.638707,0.670668,0.004549,0.009433,0.482242,approximate map position; mapped area differs by more than 25% from the area printed by BBS
+P269,paurashava,Tanore,Rajshahi,Rajshahi,core,31479.0,35436,0.990904,1.048045,0.005242,0.010764,0.48701,mapped area differs by more than 25% from the area printed by BBS
+P270,paurashava,Belkuchi,Sirajganj,Rajshahi,core,75364.0,80181,0.915637,1.04883,0.013224,0.005632,2.347842,
+P271,paurashava,Kazipur,Sirajganj,Rajshahi,core,12637.0,13358,0.261738,0.300472,0.013453,0.005044,2.667095,mapped area differs by more than 25% from the area printed by BBS
+P272,paurashava,Royganj,Sirajganj,Rajshahi,core,17318.0,17947,0.25819,0.292639,0.01213,0.003243,3.739855,
+P273,paurashava,Shahjadpur,Sirajganj,Rajshahi,core,64507.0,76005,1.120402,1.197659,0.006269,0.014911,0.420395,mapped area differs by more than 25% from the area printed by BBS
+P274,paurashava,Sirajganj,Sirajganj,Rajshahi,core,158913.0,188528,2.391161,2.515397,0.004723,0.015535,0.304034,
+P275,paurashava,Ullah Para,Sirajganj,Rajshahi,core,47693.0,58716,0.901294,1.002649,0.010223,0.018903,0.540833,
+P276,paurashava,Birampur,Dinajpur,Rangpur,core,45334.0,50100,1.361982,1.454503,0.006176,0.009088,0.679557,
+P277,paurashava,Birganj,Dinajpur,Rangpur,core,19467.0,23533,0.611277,0.632385,0.003139,0.017244,0.182041,
+P278,paurashava,Birol,Dinajpur,Rangpur,no_2011_population,,13851,0.359745,0.409605,0.0126,,,no separate 2011 population published; boundary from OpenStreetMap
+P279,paurashava,Dinajpur Sadar,Dinajpur,Rangpur,core,186727.0,212275,4.091401,4.247593,0.003471,0.011658,0.297701,
+P280,paurashava,Fulbari,Dinajpur,Rangpur,core,34786.0,39616,1.035502,1.105851,0.006176,0.01182,0.522525,
+P281,paurashava,Ghoraghat,Dinajpur,Rangpur,core,22717.0,26638,0.517384,0.662449,0.025489,0.014475,1.760907,
+P282,paurashava,Hakimpur,Dinajpur,Rangpur,core,28411.0,29118,0.750124,0.819355,0.00839,0.002235,3.754769,
+P283,paurashava,Parbatipur,Dinajpur,Rangpur,core,29143.0,44844,0.749108,0.789093,0.004852,0.03918,0.123851,
+P284,paurashava,Setabganj,Dinajpur,Rangpur,core,27335.0,29467,0.823109,0.862068,0.004303,0.006828,0.630227,
+P285,paurashava,Gaibandha Sadar,Gaibandha,Rangpur,core,67833.0,79237,1.174321,1.300111,0.009738,0.014127,0.689322,
+P286,paurashava,Gobindaganj,Gaibandha,Rangpur,core,38415.0,41497,0.704728,0.759346,0.007046,0.007016,1.004277,
+P287,paurashava,Palashbari,Gaibandha,Rangpur,no_2011_population,,46507,0.607237,0.68536,0.011696,,,no separate 2011 population published; boundary from OpenStreetMap
+P288,paurashava,Sundarganj,Gaibandha,Rangpur,core,17168.0,19322,0.330475,0.377746,0.013004,0.010745,1.210174,
+P289,paurashava,Kurigram Sadar,Kurigram,Rangpur,core,77252.0,90740,1.581761,1.770092,0.010824,0.01463,0.739873,mapped area differs by more than 25% from the area printed by BBS
+P290,paurashava,Nageshwari,Kurigram,Rangpur,core,62289.0,65993,0.93459,1.30389,0.035922,0.005251,6.840723,
+P291,paurashava,Ulipur,Kurigram,Rangpur,core,45933.0,50957,0.437661,0.608749,0.035538,0.009436,3.766112,
+P292,paurashava,Lalmonirhat Sadar,Lalmonirhat,Rangpur,core,60322.0,67131,1.060313,1.169009,0.009319,0.009723,0.95852,
+P293,paurashava,Patgram,Lalmonirhat,Rangpur,supplementary,30565.0,35841,0.897396,1.038399,0.014284,0.014476,0.986738,approximate map position
+P294,paurashava,Domar,Nilphamari,Rangpur,core,17027.0,20043,0.386653,0.44649,0.014069,0.014825,0.94896,
+P295,paurashava,Jaldhaka,Nilphamari,Rangpur,core,46211.0,54039,0.693878,0.814673,0.015826,0.014226,1.112461,
+P296,paurashava,Nilphamari Sadar,Nilphamari,Rangpur,supplementary,45386.0,75483,0.884679,0.953808,0.007104,0.046246,0.153605,population growth above 4% a year
+P297,paurashava,Saidpur,Nilphamari,Rangpur,core,123712.0,143536,2.317375,2.422063,0.004107,0.013512,0.303946,
+P298,paurashava,Boda,Panchagarh,Rangpur,supplementary,14787.0,23239,0.407406,0.520358,0.025204,0.041098,0.61326,population growth above 4% a year; mapped area differs by more than 25% from the area printed by BBS
+P299,paurashava,Debiganj,Panchagarh,Rangpur,no_2011_population,,17304,0.427716,0.467089,0.008369,,,no separate 2011 population published; boundary from OpenStreetMap
+P300,paurashava,Panchagarh Sadar,Panchagarh,Rangpur,core,45589.0,57002,1.002413,1.184536,0.016517,0.020311,0.813196,
+P301,paurashava,Badarganj,Rangpur,Rangpur,core,25286.0,28537,0.692381,0.721734,0.003854,0.010996,0.35051,
+P302,paurashava,Haragachh,Rangpur,Rangpur,supplementary,61425.0,60376,0.822695,0.908793,0.009514,-0.001566,-6.075607,population growth below 0.2% a year; mapped area differs by more than 25% from the area printed by BBS
+P303,paurashava,Pirganj,Rangpur,Rangpur,no_2011_population,,23468,0.292128,0.309663,0.005457,,,no separate 2011 population published; boundary from OpenStreetMap
+P304,paurashava,Pirganj,Thakurgaon,Rangpur,core,27700.0,31400,0.859962,0.911501,0.005448,0.011398,0.478016,
+P305,paurashava,Ranisankail,Thakurgaon,Rangpur,core,17762.0,22397,0.636039,0.650722,0.002099,0.021079,0.099568,mapped area differs by more than 25% from the area printed by BBS
+P306,paurashava,Thakurgaon Sadar,Thakurgaon,Rangpur,core,80589.0,100459,2.381535,2.468199,0.003308,0.020035,0.165119,
+P307,paurashava,Ajmiriganj,Habiganj,Sylhet,supplementary,13353.0,13424,0.122444,0.12945,0.005202,0.000482,10.790115,population growth below 0.2% a year; mapped area differs by more than 25% from the area printed by BBS
+P308,paurashava,Chunarughat,Habiganj,Sylhet,core,19651.0,23686,0.3871,0.469748,0.01941,0.016978,1.143236,
+P309,paurashava,Habiganj,Habiganj,Sylhet,core,69512.0,85628,1.521168,1.595432,0.004438,0.018956,0.234136,
+P310,paurashava,Madhabpur,Habiganj,Sylhet,core,21930.0,29987,0.449558,0.477306,0.005611,0.028446,0.197251,
+P311,paurashava,Nabiganj,Habiganj,Sylhet,core,23989.0,26944,0.46706,0.519069,0.010123,0.01056,0.958592,mapped area differs by more than 25% from the area printed by BBS
+P312,paurashava,Shayestagang,Habiganj,Sylhet,core,23314.0,30829,0.398728,0.44435,0.010402,0.0254,0.409513,
+P313,paurashava,Barlekha,Maulvibazar,Sylhet,core,22247.0,26681,0.689434,0.76075,0.009404,0.016522,0.56916,
+P314,paurashava,Kamalganj,Maulvibazar,Sylhet,core,16878.0,19435,0.488061,0.530997,0.007997,0.012824,0.623628,
+P315,paurashava,Kulaura,Maulvibazar,Sylhet,core,26150.0,30846,0.835224,0.880681,0.004948,0.015014,0.329529,
+P316,paurashava,Maulvibazar,Maulvibazar,Sylhet,core,56537.0,68303,1.369349,1.399078,0.001974,0.017187,0.114834,
+P317,paurashava,Sreemangal,Maulvibazar,Sylhet,supplementary,23031.0,23326,0.525155,0.530407,0.000909,0.001157,0.785799,population growth below 0.2% a year; mapped area differs by more than 25% from the area printed by BBS
+P318,paurashava,Chhatak,Sunamganj,Sylhet,core,44364.0,45507,0.756281,0.796876,0.00488,0.002313,2.110133,
+P319,paurashava,Derai,Sunamganj,Sylhet,core,28157.0,30852,0.474779,0.53363,0.011269,0.00831,1.356094,mapped area differs by more than 25% from the area printed by BBS
+P320,paurashava,Jagannathpur,Sunamganj,Sylhet,supplementary,40699.0,40801,0.664218,0.75927,0.013009,0.000228,57.171323,population growth below 0.2% a year
+P321,paurashava,Sunamganj,Sunamganj,Sylhet,core,65332.0,74570,1.419192,1.509999,0.005817,0.012023,0.483794,
+P322,paurashava,Beani Bazar,Sylhet,Sylhet,supplementary,42030.0,42328,0.896402,0.990765,0.00957,0.000642,14.899595,population growth below 0.2% a year
+P323,paurashava,Bishwanath,Sylhet,Sylhet,supplementary,47602.0,47764,0.742071,0.832192,0.01104,0.000309,35.746078,population growth below 0.2% a year; boundary built from the mauza list; 2011 population estimated
+P324,paurashava,Golapganj,Sylhet,Sylhet,core,32444.0,36507,0.616946,0.693534,0.011286,0.010726,1.052143,mapped area differs by more than 25% from the area printed by BBS
+P325,paurashava,Kanaighat,Sylhet,Sylhet,core,27078.0,31741,0.323577,0.390615,0.018834,0.014444,1.303936,
+P326,paurashava,Zakiganj,Sylhet,Sylhet,core,16398.0,19999,0.158934,0.211241,0.029919,0.018048,1.657792,
