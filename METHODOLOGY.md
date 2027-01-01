@@ -28,7 +28,7 @@ same period. Here that is 2011-2022, the years of the last two censuses, so $t =
 | 1 | both grow at the same rate |
 | above 1 | built-up area grows faster than population; the city spreads out |
 
-A low value is not always good. It can also point to overcrowding and a shortage of housing.
+A low value is not necessarily good, as it can also point to overcrowding and a shortage of housing.
 
 The metadata has two secondary indicators, which are also calculated: built-up area per person ($V / Pop$) and total
 change in built-up area ($(V_2 - V_1) / V_1$).
@@ -152,7 +152,7 @@ training module [10].
 The work is done on a 30 m grid, the pixel size of the module.
 
 1. **Built or not.** A pixel is built if GHS-BUILT-C puts it in a "built spaces" class (11-15 residential, 21-25
-   non-residential). No threshold of our own is needed.
+   non-residential). No extra threshold is needed.
 2. **Density.** For each pixel, the share of built pixels in the surrounding circle of 1 km² (radius 564 m) is calculated.
 3. **Urban pixels.** Built pixels with a share of 25% or more are urban. Those below are rural and left out.
 4. **Open space.** Open land within 100 m of an urban pixel is added, and so is open land under 200 ha that is fully
@@ -162,7 +162,7 @@ The work is done on a 30 m grid, the pixel size of the module.
 6. **No double counting.** Each piece of land outside the boundaries is given to the nearest city corporation or
    paurashava only.
 
-The module sets the 1 km² circle, the 25% limit, the 100 m fringe and the 25% growth rule. Some choices are ours: using
+The module sets the 1 km² circle, the 25% limit, the 100 m fringe and the 25% growth rule. The remaining choices were made for this study: using
 GHS-BUILT-C as the built map, the 200 ha limit as applied here, sampling the 10 m map every 30 m, and searching up to 20 km around
 cities and 10 km around paurashavas. For clusters other than the main one, the width of the 25% ring is calculated as if the
 cluster were a circle.

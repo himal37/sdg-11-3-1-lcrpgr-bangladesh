@@ -15,7 +15,7 @@
 `method` in the union file: `census` means the 2022 census figure is used. The two `upazila_growth_...` values mean the
 2022 figure is an estimate: the 2011 population times the median growth of the unions in the same upazila.
 
-## To download yourself
+## Separate downloads
 
 Not included because of their size or because they belong to others.
 
@@ -35,12 +35,12 @@ GHSL rasters are read from the public JRC bucket on AWS and stored in `data/cach
 
 ## Terms of use
 
-Check these before you reuse the data.
+These apply when the data is reused.
 
 - GHSL: European Commission, Joint Research Centre, CC BY 4.0. Cite the datasets as listed in METHODOLOGY.md.
 - Census tables and atlas maps: Bangladesh Bureau of Statistics.
 - The boundaries of four paurashavas (Palashbari, Pirganj in Rangpur, Birol, Debiganj) come from OpenStreetMap,
   © OpenStreetMap contributors, Open Database License (ODbL).
-- The Dhaka boundary was made from a ward shapefile of the two Dhaka city corporations. Its licence is not known to us.
+- The Dhaka boundary was made from a ward shapefile of the two Dhaka city corporations. Its licence is unknown.
 
 The boundaries were traced for statistics. They are not official and have no legal meaning.

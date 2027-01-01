@@ -84,4 +84,4 @@ In the tables `lcr` and `pgr` are yearly rates as fractions (0.0063 = 0.63%).
 
 GHSL is produced by the European Commission, Joint Research Centre. Census data are from the Bangladesh Bureau of
 Statistics. Four boundaries come from OpenStreetMap (© OpenStreetMap contributors, ODbL). See
-[data/README.md](data/README.md) before you reuse the data.
+[data/README.md](data/README.md) before reusing the data.
